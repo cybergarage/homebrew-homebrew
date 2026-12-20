@@ -1,7 +1,7 @@
 class Mupnp < Formula
   homepage "https://github.com/cybergarage/mupnp"
-  url "https://github.com/cybergarage/mupnp/archive/refs/tags/3.1.1.tar.gz"
-  sha256 "acf32fd0a16f4bfd3fd851a1fe8b06c548a409abd63cde6ee515c08e77218ce2"
+  url "https://github.com/cybergarage/mupnp/archive/refs/tags/3.2.1.tar.gz"
+  sha256 "66dd0dff178a0e63d60df9bc0106a0c0e4d85d98f8bc92d80e3641f8645b1567"
 
   depends_on "autoconf" => :build
   depends_on "automake" => :build
